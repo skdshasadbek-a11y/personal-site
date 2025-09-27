@@ -1,0 +1,10 @@
+:root{--bg:#f7f7f9;--accent:#222}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; margin:0;background:var(--bg);color:var(--accent);}
+.site-header{display:flex;align-items:center;gap:16px;padding:32px}
+.avatar{width:96px;height:96px;border-radius:12px;object-fit:cover}
+h1{margin:0;font-size:28px}
+.subtitle{margin:0;color:#555}
+.content{padding:0 32px 64px}
+.bio, .contacts{background:white;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);margin-bottom:16px}
+.site-footer{text-align:center;padding:24px;color:#666}

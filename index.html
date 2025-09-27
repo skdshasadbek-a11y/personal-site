@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мой сайт — Имя Фамилия</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<img class="avatar" src="avatar.jpg" alt="Фото Имя Фамилия">
+<h1>Имя Фамилия</h1>
+<p class="subtitle">Город • Короткая деятельность</p>
+</header>
+
+<main class="content">
+<section class="bio">
+<h2>Обо мне</h2>
+<p>Краткая биография: где учусь, чем интересуюсь, навыки и т. д.</p>
+<ul>
+<li>Дата рождения: 01.01.2000</li>
+<li>Контакты: +998-XX-XXX-XXXX (или форма обратной связи)</li>
+</ul>
+</section>
+
+<section class="contacts">
+<h2>Контакты</h2>
+<p>Email: example@mail.com</p>
+<p>Telegram: @username</p>
+</section>
+</main>
+
+<footer class="site-footer">© <span id="year"></span> Имя Фамилия</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
